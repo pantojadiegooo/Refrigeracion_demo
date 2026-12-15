@@ -1,0 +1,8 @@
+{
+  "name": "Nova Aura — Refrigeración y Aire Acondicionado",
+  "description": "Sitio web oficial de Nova Aura: instalación, mantenimiento preventivo y correctivo, ductería y refrigeración en Ciudad de México.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
