@@ -17,7 +17,7 @@ export function MirageSection() {
           </p>
           
         </div>
-        <Gallery label="Mirage" photos={['cajas','equipos','maps4','maps7']} className="w-full aspect-[4/3] rounded-2xl" />
+        <Gallery label="Mirage" photos={['cajas','exterior','equipos']} className="w-full aspect-[4/3] rounded-2xl" />
       </div>
     </section>
   );

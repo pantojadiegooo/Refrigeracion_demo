@@ -16,8 +16,8 @@ const SPECIALTIES = [
       'Instalación sin costo en la compra de tu minisplit. Consulta condiciones al cotizar.',
       'Soluciones minisplit, inverter y multi-split para hogares y negocios.',
     ],
-    image: '/src/assets/images/proyecto_residencial_terraza_1797362639723.jpg',
-    imageAlt: 'Espacio residencial climatizado con difusores de aire en el techo',
+    image: './src/assets/images/nova-real/t0.jpg',
+    imageAlt: 'Unidad exterior instalada sobre una ventana',
     serviceId: 'instalacion-ac',
     icon: AirVent,
   },
@@ -30,8 +30,8 @@ const SPECIALTIES = [
       'Mantenimiento preventivo, correctivo y refacciones.',
       'Verificación del funcionamiento y la temperatura del equipo.',
     ],
-    image: '/src/assets/images/proyecto_refrigeracion_comercial_1797362641800.jpg',
-    imageAlt: 'Vitrinas de refrigeración comercial con puertas de vidrio',
+    image: './src/assets/images/nova-real/p12.jpg',
+    imageAlt: 'Vitrina de refrigeración comercial atendida por Nova Aura',
     serviceId: 'reparacion-refrigeracion',
     icon: Snowflake,
   },
@@ -60,15 +60,16 @@ export function SpecialtiesSection({ onSelectServiceForQuote }: SpecialtiesSecti
               key={serviceId}
               className="group flex flex-col overflow-hidden rounded-3xl sm:rounded-[2rem] bg-white border border-[#CBE9FD] shadow-[0_20px_44px_-32px_rgba(2,132,199,0.4)] transition-colors hover:border-[#38BDF8]"
             >
-              <div className="relative aspect-[16/10] overflow-hidden bg-[#E4F4FF]">
-                <SafeImage
+              <div className="relative aspect-[16/10] flex gap-1 overflow-hidden bg-[#E4F4FF]">
+                <div className="min-w-0 flex-1"><SafeImage
                   src={image}
                   alt={imageAlt}
                   fallbackTitle={title}
                   width={1376}
                   height={768}
                   className="w-full h-full object-cover motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.025]"
-                />
+                /></div>
+                <img loading="lazy" className="w-[36%] object-cover" src={'./src/assets/images/nova-real/'+(serviceId==='instalacion-ac'?'t8':'t20')+'.jpg'} alt={serviceId==='instalacion-ac'?'Condensadora instalada en azotea':'Revisión del circuito de refrigeración'}/>
               </div>
               <div className="flex flex-1 flex-col gap-5 p-5 sm:p-7 lg:p-8">
                 <div className="flex items-start gap-4">
@@ -109,3 +110,4 @@ export function SpecialtiesSection({ onSelectServiceForQuote }: SpecialtiesSecti
     </section>
   );
 }
+

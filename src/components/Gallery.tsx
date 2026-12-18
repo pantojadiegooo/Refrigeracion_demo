@@ -1,6 +1,7 @@
 import {useState, useEffect, useRef} from 'react'
 import {Pause, Play} from 'lucide-react'
 const images: Record<string,string[]> = {
+exterior:['nova-real/f17.jpg','Unidad exterior en fachada'],
 maps1:['nova-real/maps1.jpg','Servicio de refrigeración'],
 maps2:['nova-real/maps2.jpg','Medición con manómetros'],
 maps3:['nova-real/maps3.jpg','Electrónica de control'],
