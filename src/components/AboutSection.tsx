@@ -18,9 +18,9 @@ export function AboutSection() {
           </div>
           <div className="md:col-span-8">
             <p className="text-[15px] sm:text-lg leading-relaxed text-[#0369A1]">
-              En <strong className="font-semibold text-[#0C4A6E]">Nova Aura</strong> somos especialistas
-              en aire acondicionado y refrigeración. Desde Iztapalapa, atendemos hogares y negocios
-              con diagnóstico preciso, puntualidad y trato cercano.
+              En <strong className="font-semibold text-[#0C4A6E]">Nova Aura</strong> no solo vendemos
+              aires, resolvemos climas. Desde Iztapalapa, atendemos hogares y negocios con
+              soluciones de aire acondicionado y refrigeración.
             </p>
           </div>
         </div>
@@ -51,8 +51,8 @@ export function AboutSection() {
           </div>
           <div className="md:col-span-8 space-y-3.5 sm:space-y-4 text-[15px] sm:text-lg leading-relaxed text-[#0369A1]">
             <p>
-              Limpiamos, revisamos y verificamos el funcionamiento de tu equipo para evitar fallas,
-              mejorar su eficiencia y prolongar su vida útil.
+              El polvo, la pelusa y el sarro afectan el rendimiento de tu equipo. Realizamos
+              limpieza, revisión y mantenimiento para prevenir fallas y prolongar su vida útil.
             </p>
           </div>
         </div>

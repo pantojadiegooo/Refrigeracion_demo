@@ -65,7 +65,7 @@ export const SERVICES_CATALOG: ServiceItem[] = [
     number: '01',
     title: 'Instalación de aire acondicionado',
     category: 'Climatización',
-    summary: 'Colocación de minisplit, inverter y multi-split.',
+    summary: 'Venta e instalación de minisplits y equipos inverter.',
     includes: 'Soportería, tubería aislada, prueba de vacío y puesta en marcha',
     turnaround: 'Instalación en 1 jornada',
   },

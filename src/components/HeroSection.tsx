@@ -61,8 +61,8 @@ export function HeroSection({ onRequestService }: HeroSectionProps) {
               </h1>
 
               <p className="text-[15px] sm:text-lg leading-relaxed text-[#0369A1] max-w-xl">
-                Instalación, mantenimiento y reparación de aire acondicionado, refrigeración y
-                ductería para hogares y negocios en CDMX.
+                Venta, instalación, mantenimiento y reparación de aire acondicionado y
+                refrigeración, además de ductería en CDMX.
               </p>
 
               <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 pt-1">

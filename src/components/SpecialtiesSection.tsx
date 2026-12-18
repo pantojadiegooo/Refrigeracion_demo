@@ -1,6 +1,5 @@
-import { AirVent, ArrowUpRight, Snowflake } from 'lucide-react';
+import { AirVent, ArrowUpRight, Check, Snowflake } from 'lucide-react';
 import { SafeImage } from './SafeImage';
-import { ClientMaterials } from './ClientMaterials';
 
 interface SpecialtiesSectionProps {
   onSelectServiceForQuote: (serviceId: string) => void;
@@ -9,7 +8,14 @@ interface SpecialtiesSectionProps {
 const SPECIALTIES = [
   {
     title: 'Aire acondicionado',
-    description: 'Instalación y mantenimiento para hogares y negocios.',
+    description: 'Venta, instalación y mantenimiento de minisplits para tu espacio.',
+    details: [
+      'York, Carrier y otras marcas para distintos presupuestos.',
+      'Cálculo de carga térmica para elegir el equipo adecuado.',
+      'Enfriamiento, deshumidificación y filtración según el modelo.',
+    ],
+    offer: 'Instalación sin costo en la compra de tu minisplit.',
+    offerNote: 'Consulta condiciones al cotizar.',
     image: '/src/assets/images/proyecto_residencial_terraza_1797362639723.jpg',
     imageAlt: 'Espacio residencial climatizado con difusores de aire en el techo',
     serviceId: 'instalacion-ac',
@@ -18,6 +24,13 @@ const SPECIALTIES = [
   {
     title: 'Refrigeración',
     description: 'Mantenimiento y reparación de equipos residenciales y comerciales.',
+    details: [
+      'Refrigeradores, vitrinas y cámaras de conservación.',
+      'Diagnóstico técnico y detección de fugas.',
+      'Mantenimiento preventivo, correctivo y refacciones.',
+    ],
+    offer: null,
+    offerNote: null,
     image: '/src/assets/images/proyecto_refrigeracion_comercial_1797362641800.jpg',
     imageAlt: 'Vitrinas de refrigeración comercial con puertas de vidrio',
     serviceId: 'reparacion-refrigeracion',
@@ -40,7 +53,7 @@ export function SpecialtiesSection({ onSelectServiceForQuote }: SpecialtiesSecti
         </h2>
 
         <div className="mt-7 sm:mt-10 grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
-          {SPECIALTIES.map(({ title, description, image, imageAlt, serviceId, icon: Icon }) => (
+          {SPECIALTIES.map(({ title, description, details, offer, offerNote, image, imageAlt, serviceId, icon: Icon }) => (
             <article
               key={serviceId}
               className="group flex flex-col overflow-hidden rounded-3xl sm:rounded-[2rem] bg-white border border-[#CBE9FD] shadow-[0_20px_44px_-32px_rgba(2,132,199,0.4)] transition-colors hover:border-[#38BDF8]"
@@ -67,6 +80,20 @@ export function SpecialtiesSection({ onSelectServiceForQuote }: SpecialtiesSecti
                     <p className="text-sm sm:text-base leading-relaxed text-[#0369A1]">{description}</p>
                   </div>
                 </div>
+                <ul className="space-y-2.5 text-sm leading-relaxed text-[#0369A1]">
+                  {details.map((detail) => (
+                    <li key={detail} className="flex items-start gap-2.5">
+                      <Check className="w-4 h-4 mt-0.5 text-[#0284C7] shrink-0" aria-hidden="true" />
+                      <span>{detail}</span>
+                    </li>
+                  ))}
+                </ul>
+                {offer && (
+                  <div className="rounded-xl bg-[#F0F9FF] border border-[#CBE9FD] px-4 py-3">
+                    <p className="text-sm font-semibold text-[#0C4A6E]">{offer}</p>
+                    <p className="mt-1 text-xs text-[#0369A1]">{offerNote}</p>
+                  </div>
+                )}
                 <button
                   type="button"
                   onClick={() => onSelectServiceForQuote(serviceId)}
@@ -82,7 +109,6 @@ export function SpecialtiesSection({ onSelectServiceForQuote }: SpecialtiesSecti
             </article>
           ))}
         </div>
-        <ClientMaterials />
       </div>
     </section>
   );
