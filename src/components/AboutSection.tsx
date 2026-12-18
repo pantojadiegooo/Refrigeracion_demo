@@ -15,11 +15,11 @@ export function AboutSection() {
             En <strong className="text-[#0C4A6E]">Nova Aura</strong> no solo vendemos aire, resolvemos climas. Desde Iztapalapa atendemos hogares y negocios con soluciones de aire acondicionado y refrigeración.
           </p>
         </header>
-        <figure className="w-full overflow-hidden rounded-3xl">
-          <SafeImage src="./src/assets/images/nova-real/t14.jpg"
+        <figure className="mx-auto w-full max-w-[600px] overflow-hidden rounded-3xl">
+          <SafeImage src="./src/assets/images/nova-real/instalacion-nova-aura-hd.jpg"
             alt="Técnico de Nova Aura durante la instalación de aire acondicionado"
-            width={195} height={325}
-            className="block w-full h-auto aspect-[4/5] sm:aspect-square md:aspect-[5/4] object-cover object-[50%_55%]" />
+            width={1152} height={2048}
+            className="block w-full h-auto aspect-[4/5] sm:aspect-[10/11] object-cover object-[50%_44%]" />
         </figure>
       </div>
     </section>
