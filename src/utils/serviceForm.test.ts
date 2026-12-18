@@ -64,7 +64,7 @@ test('buildWhatsAppSummaryUrl encodes folio and key request fields into wa.me li
     submittedAtIso: '2026-12-15T12:00:00.000Z',
   });
 
-  assert.ok(url.startsWith('https://wa.me/525662100600?text='));
+  assert.ok(url.startsWith('https://wa.me/525662100682?text='));
   const decoded = decodeURIComponent(url.split('?text=')[1] ?? '');
   assert.match(decoded, /NA-2026-0001/);
   assert.match(decoded, /Diego Castillo/);

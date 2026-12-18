@@ -1,5 +1,6 @@
 import { AirVent, ArrowUpRight, Snowflake } from 'lucide-react';
 import { SafeImage } from './SafeImage';
+import { ClientMaterials } from './ClientMaterials';
 
 interface SpecialtiesSectionProps {
   onSelectServiceForQuote: (serviceId: string) => void;
@@ -81,6 +82,7 @@ export function SpecialtiesSection({ onSelectServiceForQuote }: SpecialtiesSecti
             </article>
           ))}
         </div>
+        <ClientMaterials />
       </div>
     </section>
   );

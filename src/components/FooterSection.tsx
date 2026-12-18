@@ -61,6 +61,12 @@ export function FooterSection() {
               Especialidades
             </a>
             <a
+              href="#resenas"
+              className="inline-flex items-center min-h-11 px-1 hover:text-white transition-colors whitespace-nowrap"
+            >
+              Reseñas
+            </a>
+            <a
               href="#solicitud"
               className="inline-flex items-center min-h-11 px-1 hover:text-white transition-colors whitespace-nowrap"
             >

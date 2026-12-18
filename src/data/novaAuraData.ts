@@ -40,12 +40,13 @@ export const NOVA_AURA_COMPANY = {
     'Ignacio Allende #33, Col. Paraje Zacatepec, Alcaldía Iztapalapa, C.P. 09560, Ciudad de México, CDMX',
   shortLocation: 'Iztapalapa · Ciudad de México',
   schedule: 'Lunes a viernes · Desde las 9:00 a.m. · Atención en CDMX y Área Metropolitana',
-  phoneDisplay: '+52 56 6210 0600',
-  phoneHref: 'tel:+525662100600',
+  phoneDisplay: '+52 56 6210 0682',
+  phoneDigits: '525662100682',
+  phoneHref: 'tel:+525662100682',
   email: 'contacto@novaaura.mx',
   emailHref: 'mailto:contacto@novaaura.mx',
   whatsappUrl:
-    'https://wa.me/525662100600?text=Hola%20Nova%20Aura%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20climatizaci%C3%B3n%20y%20refrigeraci%C3%B3n.',
+    'https://wa.me/525662100682?text=Hola%20Nova%20Aura%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20climatizaci%C3%B3n%20y%20refrigeraci%C3%B3n.',
   facebookUrl: 'https://www.facebook.com/share/1bpuKXMcJZ',
   googleMapsUrl:
     'https://www.google.com/maps/search/?api=1&query=Nova+Aura+Refrigeraci%C3%B3n+y+Aire+Acondicionado+Ignacio+Allende+33+Paraje+Zacatepec+Iztapalapa+CDMX',

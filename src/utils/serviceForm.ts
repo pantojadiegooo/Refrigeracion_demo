@@ -1,3 +1,5 @@
+import { NOVA_AURA_COMPANY } from '../data/novaAuraData';
+
 export interface ServiceRequestInput {
   fullName: string;
   phone: string;
@@ -62,7 +64,7 @@ export function createRequestFolio(date: Date, sequence: number): string {
 
 export function buildWhatsAppSummaryUrl(
   request: SubmittedServiceRequest,
-  whatsappPhoneDigits = '525662100600'
+  whatsappPhoneDigits: string = NOVA_AURA_COMPANY.phoneDigits
 ): string {
   const lines = [
     `Hola Nova Aura, registré mi solicitud con folio ${request.folio}.`,
@@ -76,6 +78,6 @@ export function buildWhatsAppSummaryUrl(
     `• Detalles: ${request.details.trim()}`,
   ].filter((line): line is string => Boolean(line));
 
-  const phone = normalizeDigits(whatsappPhoneDigits) || '525662100600';
+  const phone = normalizeDigits(whatsappPhoneDigits) || NOVA_AURA_COMPANY.phoneDigits;
   return `https://wa.me/${phone}?text=${encodeURIComponent(lines.join('\n'))}`;
 }

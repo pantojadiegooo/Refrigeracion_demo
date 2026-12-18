@@ -6,6 +6,7 @@ const NAV_LINKS = [
   { href: '#quienes-somos', label: 'Quiénes somos' },
   { href: '#servicios', label: 'Servicios' },
   { href: '#especialidades', label: 'Especialidades' },
+  { href: '#resenas', label: 'Reseñas' },
   { href: '#solicitud', label: 'Contacto' },
 ];
 

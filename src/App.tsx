@@ -4,6 +4,7 @@ import { FooterSection } from './components/FooterSection';
 import { HeroSection } from './components/HeroSection';
 import { Navbar } from './components/Navbar';
 import { SpecialtiesSection } from './components/SpecialtiesSection';
+import { ReviewsSection } from './components/ReviewsSection';
 import { ServiceRequestSection } from './components/ServiceRequestSection';
 import { ServicesSection } from './components/ServicesSection';
 import { SERVICES_CATALOG } from './data/novaAuraData';
@@ -45,6 +46,7 @@ export default function App() {
         <AboutSection />
         <ServicesSection onSelectServiceForQuote={handleSelectServiceForQuote} />
         <SpecialtiesSection onSelectServiceForQuote={handleSelectServiceForQuote} />
+        <ReviewsSection />
         <ServiceRequestSection
           preselectedServiceId={selection.serviceId}
           preselectionVersion={selection.version}
@@ -55,4 +57,3 @@ export default function App() {
     </div>
   );
 }
-

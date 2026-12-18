@@ -11,9 +11,9 @@ export function AboutSection() {
         {/* Part 1: Mirrored 4 + 8 Company History Grid */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-6 lg:gap-10 items-start">
           <div className="md:col-span-4 space-y-2.5">
-            <p className="text-xs sm:text-sm font-semibold text-[#0EA5E9]">Nuestra historia</p>
+            <p className="text-xs sm:text-sm font-semibold text-[#0EA5E9]">Quiénes somos</p>
             <h2 className="text-2xl sm:text-4xl font-bold tracking-[-0.03em] text-[#0C4A6E]">
-              Quiénes somos
+              Nuestra historia
             </h2>
           </div>
           <div className="md:col-span-8">
@@ -37,22 +37,16 @@ export function AboutSection() {
               className="w-full h-full object-cover"
             />
           </div>
-          <figcaption className="mt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-xs sm:text-sm text-[#0369A1]">
-            <span>Calibración digital de presión y revisión integral en campo</span>
-            <span className="text-[#0284C7] sm:text-[#0369A1]">
-              Nova Aura · Refrigeración y Aire Acondicionado
-            </span>
-          </figcaption>
         </figure>
 
         {/* Part 3: Exact Mirrored 4 + 8 Preventive & Corrective Maintenance Grid */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-6 lg:gap-10 items-start pt-1">
           <div className="md:col-span-4 space-y-2.5">
             <p className="text-xs sm:text-sm font-semibold text-[#0EA5E9]">
-              Mantenimiento técnico
+              Cómo cuidamos tu equipo con mantenimiento de precisión
             </p>
             <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold tracking-[-0.025em] text-[#0C4A6E]">
-              Cuidamos tu equipo
+              Mantenimiento técnico
             </h3>
           </div>
           <div className="md:col-span-8 space-y-3.5 sm:space-y-4 text-[15px] sm:text-lg leading-relaxed text-[#0369A1]">

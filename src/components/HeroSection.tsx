@@ -56,16 +56,6 @@ export function HeroSection({ onRequestService }: HeroSectionProps) {
           {/* Left Narrative & Primary Action Column */}
           <div className="lg:col-span-6 flex flex-col justify-between gap-6 sm:gap-8">
             <div className="space-y-4 sm:space-y-6">
-              <p className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-0.5 sm:gap-2 text-xs sm:text-sm font-medium text-[#0369A1]">
-                <span>{NOVA_AURA_COMPANY.tagline}</span>
-                <span aria-hidden="true" className="hidden sm:inline text-[#7DD3FC]">
-                  ·
-                </span>
-                <span className="text-[#0284C7] sm:text-[#0369A1]">
-                  {NOVA_AURA_COMPANY.shortLocation}
-                </span>
-              </p>
-
               <h1 className="text-[clamp(2rem,7.2vw,3.75rem)] font-bold leading-[1.06] tracking-[-0.035em] text-[#0C4A6E] max-w-xl">
                 Climatización precisa para espacios que respiran confort.
               </h1>
