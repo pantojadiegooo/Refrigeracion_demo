@@ -20,7 +20,7 @@ import {
 
 interface ServiceRequestSectionProps {
   preselectedServiceId: string;
-  preselectedNote: string;
+  preselectionVersion: number;
 }
 
 const STORAGE_KEY = 'nova_aura_service_requests_v1';
@@ -53,7 +53,7 @@ function loadSavedRequests(): SubmittedServiceRequest[] {
 
 export function ServiceRequestSection({
   preselectedServiceId,
-  preselectedNote,
+  preselectionVersion,
 }: ServiceRequestSectionProps) {
   const [formState, setFormState] = useState<ServiceRequestInput>({
     fullName: '',
@@ -79,13 +79,9 @@ export function ServiceRequestSection({
     setFormState((prev) => ({
       ...prev,
       serviceId: preselectedServiceId,
-      details:
-        preselectedNote && !prev.details.trim()
-          ? `Interés en proyecto o servicio similar a: ${preselectedNote}.`
-          : prev.details,
     }));
     setLatestConfirmation(null);
-  }, [preselectedServiceId, preselectedNote]);
+  }, [preselectedServiceId, preselectionVersion]);
 
   const updateField = <K extends keyof ServiceRequestInput>(
     field: K,

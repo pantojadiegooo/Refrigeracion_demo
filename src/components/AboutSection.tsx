@@ -18,12 +18,9 @@ export function AboutSection() {
           </div>
           <div className="md:col-span-8">
             <p className="text-[15px] sm:text-lg leading-relaxed text-[#0369A1]">
-              <strong className="font-semibold text-[#0C4A6E]">Nova Aura</strong> nació en la Ciudad
-              de México con una convicción sencilla: el aire acondicionado y la refrigeración deben
-              funcionar en silencio, con eficiencia y sin sorpresas. Desde nuestro taller en
-              Iztapalapa hemos crecido gracias a clientes que valoran el diagnóstico técnico exacto,
-              la puntualidad en cada entrega y el trato cercano de especialistas que cuidan cada
-              espacio como propio.
+              En <strong className="font-semibold text-[#0C4A6E]">Nova Aura</strong> somos especialistas
+              en aire acondicionado y refrigeración. Desde Iztapalapa, atendemos hogares y negocios
+              con diagnóstico preciso, puntualidad y trato cercano.
             </p>
           </div>
         </div>
@@ -55,21 +52,13 @@ export function AboutSection() {
               Mantenimiento técnico
             </p>
             <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold tracking-[-0.025em] text-[#0C4A6E]">
-              Cómo cuidamos tu equipo con mantenimiento de precisión
+              Cuidamos tu equipo
             </h3>
           </div>
           <div className="md:col-span-8 space-y-3.5 sm:space-y-4 text-[15px] sm:text-lg leading-relaxed text-[#0369A1]">
             <p>
-              Nuestro mantenimiento preventivo y correctivo va mucho más allá de una limpieza
-              superficial. Realizamos lavado profundo de serpentines, turbinas y charolas de
-              drenaje, medimos presiones de gas refrigerante con manómetros digitales, revisamos
-              sensores térmicos y verificamos el consumo eléctrico de compresores y tarjetas.
-            </p>
-            <p>
-              Tanto en equipos residenciales como en sistemas comerciales de refrigeración y
-              ductería, cada visita concluye con pruebas reales de temperatura y hermeticidad para
-              prevenir fugas, alargar la vida útil de tu inversión y asegurar aire limpio todo el
-              año.
+              Limpiamos, revisamos y verificamos el funcionamiento de tu equipo para evitar fallas,
+              mejorar su eficiencia y prolongar su vida útil.
             </p>
           </div>
         </div>

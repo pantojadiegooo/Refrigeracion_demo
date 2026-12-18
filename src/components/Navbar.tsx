@@ -5,8 +5,7 @@ import { NOVA_AURA_COMPANY } from '../data/novaAuraData';
 const NAV_LINKS = [
   { href: '#quienes-somos', label: 'Quiénes somos' },
   { href: '#servicios', label: 'Servicios' },
-  { href: '#proyectos', label: 'Proyectos' },
-  { href: '#resenas', label: 'Reseñas' },
+  { href: '#especialidades', label: 'Especialidades' },
   { href: '#solicitud', label: 'Contacto' },
 ];
 
