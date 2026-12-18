@@ -68,21 +68,7 @@
   animation: nova-hero-arrive .95s cubic-bezier(.18,.82,.22,1) both;
 }
 
-.nova-hero__intro {
-  display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  align-items: center;
-  gap: clamp(.65rem, 1.5vw, 1.6rem);
-  max-width: 42rem;
-}
-
-.nova-hero__mascot {
-  display: block;
-  width: 100%;
-  max-width: clamp(7.8rem, 12vw, 12rem);
-  height: auto;
-  mix-blend-mode: multiply;
-}
+.nova-hero__intro { max-width:42rem; }
 
 .nova-hero__title {
   position: relative;
@@ -243,55 +229,8 @@
   pointer-events: none;
 }
 
-.nova-air__halo {
-  stroke: url(#nova-air-bed);
-  stroke-linecap: round;
-  opacity: .29;
-}
-
-.nova-air__thread {
-  stroke: url(#nova-air-bed);
-  stroke-linecap: round;
-  opacity: .85;
-}
-
-.nova-air__pulse {
-  stroke: url(#nova-air-light);
-  stroke-linecap: round;
-  stroke-dasharray: .12 .88;
-  stroke-dashoffset: 1;
-  animation: nova-air-flow 3.1s linear infinite;
-}
-
-.nova-air__blue-pulse {
-  stroke: url(#nova-air-blue);
-  stroke-linecap: round;
-  stroke-dasharray: .28 .72;
-  stroke-dashoffset: .83;
-  opacity: .85;
-  animation: nova-air-blue-flow 4.5s linear infinite;
-}
-
-.nova-air__pulse--1 { animation-duration: 3.75s; animation-delay: -.7s; }
-.nova-air__pulse--2 { animation-duration: 3.35s; animation-delay: -1.48s; }
-.nova-air__pulse--3 { animation-duration: 4.15s; animation-delay: -2.3s; }
-.nova-air__pulse--4 { animation-duration: 3.6s; animation-delay: -1.95s; }
-
-.nova-air__particles {
-  stroke: #E7FCFF;
-  stroke-linecap: round;
-  stroke-dasharray: .004 .135;
-  stroke-dashoffset: 1;
-  opacity: .85;
-  animation: nova-air-flow 5.6s linear infinite;
-}
-.nova-air__particles--second {
-  stroke: #4DD2FF;
-  opacity: .7;
-  stroke-dasharray: .003 .19;
-  animation-duration: 4.15s;
-  animation-delay: -1.5s;
-}
+.nova-air__pulse {stroke-width:7; filter:blur(3px); stroke-dasharray:.28 .72; animation:nova-drift 5s linear infinite;}
+@keyframes nova-drift {from{stroke-dashoffset:.28}to{stroke-dashoffset:-.72}}
 
 .nova-hero__motion-toggle {
   position: absolute;
@@ -474,3 +413,4 @@
     transform: none !important;
   }
 }
+

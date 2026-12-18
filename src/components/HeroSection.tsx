@@ -10,13 +10,10 @@ interface HeroSectionProps {
 
 // The scene uses the dimensions of the actual photo; the stream starts at
 // the outlet of the minisplit and follows the room rather than floating randomly.
-const AIR_PATHS = [
-  'M 239 226 C 335 252 350 338 450 360 C 555 385 576 239 700 269 C 846 304 829 481 702 480 C 592 480 554 389 647 351 C 787 295 938 528 1430 418',
-  'M 257 229 C 355 251 376 320 472 344 C 583 367 594 219 716 251 C 870 289 845 501 694 499 C 571 497 534 369 638 333 C 795 278 954 508 1434 384',
-  'M 277 234 C 377 253 404 304 495 327 C 607 352 615 204 734 237 C 897 278 865 523 681 518 C 549 512 513 350 626 316 C 809 261 974 483 1434 355',
-  'M 300 236 C 395 250 426 287 516 309 C 636 331 637 189 753 221 C 928 269 890 541 668 534 C 524 529 491 333 611 301 C 826 246 995 459 1436 329',
-  'M 228 224 C 303 260 340 395 480 420 C 650 449 772 339 915 407 C 1027 461 1045 584 1179 591 C 1300 598 1348 554 1436 523',
-];
+const AIR_PATHS = Array.from({length:9},(_,i)=>{
+  const x=182+i*19, y=185+i*7
+  return 'M '+x+' '+y+' c '+(65+i*5)+' 34 '+(150+i*13)+' '+(151-i*9)+' '+(372+i*33)+' '+(217-i*15)
+})
 
 export function HeroSection({ onRequestService }: HeroSectionProps) {
   const section = useRef<HTMLElement>(null);
@@ -40,23 +37,6 @@ export function HeroSection({ onRequestService }: HeroSectionProps) {
       data-motion={paused || !visible ? 'paused' : 'running'}
       aria-labelledby="hero-title"
     >
-      <div className="nova-hero__ambient" aria-hidden="true">
-        <svg className="nova-hero__ambient-air" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" fill="none">
-          <defs>
-            <linearGradient id="nova-ambient-colour" x1="0" y1="610" x2="1390" y2="160" gradientUnits="userSpaceOnUse">
-              <stop stopColor="#1BA9E7" stopOpacity=".12" />
-              <stop offset=".38" stopColor="#29B7EC" stopOpacity=".82" />
-              <stop offset=".68" stopColor="#7DDBFF" stopOpacity=".7" />
-              <stop offset="1" stopColor="#D5F7FF" stopOpacity=".05" />
-            </linearGradient>
-          </defs>
-          <path className="nova-hero__ambient-bed" d="M-120 676 C 90 549 274 738 483 621 C 651 527 532 475 484 531 C 435 589 610 662 773 533 C 994 359 1227 321 1510 152" />
-          <path className="nova-hero__ambient-streak" pathLength="1" d="M-120 676 C 90 549 274 738 483 621 C 651 527 532 475 484 531 C 435 589 610 662 773 533 C 994 359 1227 321 1510 152" />
-          <path className="nova-hero__ambient-streak nova-hero__ambient-streak--second" pathLength="1" d="M-120 696 C 93 565 283 751 502 640 C 678 552 551 488 502 543 C 443 608 631 689 795 553 C 1002 382 1238 342 1510 176" />
-          <path className="nova-hero__ambient-streak nova-hero__ambient-streak--third" pathLength="1" d="M-116 715 C 96 584 299 770 520 661 C 701 572 568 512 522 564 C 466 631 655 711 821 576 C 1022 401 1246 365 1512 200" />
-        </svg>
-      </div>
-
       <div className="nova-hero__layout">
         <div className="nova-hero__content">
           <div className="nova-hero__intro">
@@ -64,9 +44,7 @@ export function HeroSection({ onRequestService }: HeroSectionProps) {
               <span className="nova-hero__title-line">Respira un</span>
               <span className="nova-hero__title-line nova-hero__title-line--accent">aire nuevo.</span>
             </h1>
-            <SafeImage src="/src/assets/images/nova-real/pinguino-nova-aura.jpg"
-              alt="Pingüino técnico de Nova Aura con uniforme rojo y manómetros"
-              width={1066} height={1599} loading="eager" className="nova-hero__mascot" />
+
           </div>
           <p className="nova-hero__description">
             No solo vendemos aire, resolvemos climas.
@@ -98,37 +76,17 @@ export function HeroSection({ onRequestService }: HeroSectionProps) {
             />
             <svg className="nova-hero__air" viewBox="0 0 1376 768" preserveAspectRatio="xMinYMid slice" fill="none" aria-hidden="true">
               <defs>
-                <linearGradient id="nova-air-bed" x1="240" y1="225" x2="1376" y2="566" gradientUnits="userSpaceOnUse">
-                  <stop stopColor="#E7FBFF" stopOpacity=".1" />
-                  <stop offset=".19" stopColor="#A7ECFF" stopOpacity=".68" />
-                  <stop offset=".48" stopColor="#38C8FF" stopOpacity=".55" />
-                  <stop offset=".78" stopColor="#BDF5FF" stopOpacity=".58" />
-                  <stop offset="1" stopColor="#E8FDFF" stopOpacity=".08" />
-                </linearGradient>
-                <linearGradient id="nova-air-light" x1="240" y1="225" x2="1376" y2="566" gradientUnits="userSpaceOnUse">
-                  <stop stopColor="#FFFFFF" stopOpacity=".55" />
-                  <stop offset=".25" stopColor="#B8F6FF" />
-                  <stop offset=".52" stopColor="#F8FFFF" />
-                  <stop offset=".78" stopColor="#73DFFF" />
-                  <stop offset="1" stopColor="#FFFFFF" stopOpacity=".2" />
-                </linearGradient>
-                <linearGradient id="nova-air-blue" x1="240" y1="226" x2="1370" y2="564" gradientUnits="userSpaceOnUse">
-                  <stop stopColor="#6CDDFF" stopOpacity=".5" />
-                  <stop offset=".42" stopColor="#1CAEEB" />
-                  <stop offset=".73" stopColor="#72E4FF" />
-                  <stop offset="1" stopColor="#BDF5FF" stopOpacity="0" />
+                <linearGradient id="mist" x1="0%" x2="100%">
+                  <stop stopColor="white" stopOpacity="0"/>
+                  <stop offset=".12" stopColor="#effcff" stopOpacity=".65"/>
+                  <stop offset=".48" stopColor="#c2efff" stopOpacity=".32"/>
+                  <stop offset="1" stopColor="white" stopOpacity="0"/>
                 </linearGradient>
               </defs>
-              {AIR_PATHS.map((d, index) => (
-                <g key={index}>
-                  <path d={d} className="nova-air__halo" strokeWidth={index === 0 ? 25 : 12} />
-                  <path d={d} className="nova-air__thread" strokeWidth={index === 0 ? 3.5 : 1.7} />
-                  <path d={d} pathLength="1" className={`nova-air__pulse nova-air__pulse--${index}`} strokeWidth={index === 0 ? 5 : 3.2} />
-                  <path d={d} pathLength="1" className={`nova-air__blue-pulse nova-air__pulse--${index}`} strokeWidth={index === 0 ? 3 : 2} />
-                </g>
-              ))}
-              <path className="nova-air__particles" pathLength="1" d={AIR_PATHS[1]} strokeWidth="4" />
-              <path className="nova-air__particles nova-air__particles--second" pathLength="1" d={AIR_PATHS[4]} strokeWidth="3" />
+              {AIR_PATHS.map((d,i)=><g key={i} stroke="url(#mist)" strokeLinecap="round">
+                <path d={d} strokeWidth="16" style={{filter:'blur(8px)',opacity:.38}}/>
+                <path d={d} pathLength="1" className="nova-air__pulse" style={{animationDuration:(4.8+i%4*.55)+'s',animationDelay:(-i*1.73)+'s'}}/>
+              </g>)}
             </svg>
           </div>
           <div className="nova-hero__photo-tint" aria-hidden="true" />
@@ -146,3 +104,4 @@ export function HeroSection({ onRequestService }: HeroSectionProps) {
     </section>
   );
 }
+
