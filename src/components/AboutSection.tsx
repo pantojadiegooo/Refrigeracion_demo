@@ -1,6 +1,8 @@
 import { NOVA_AURA_COMPANY } from '../data/novaAuraData';
 import { SafeImage } from './SafeImage';
 
+const maintenanceBrochure = `${import.meta.env.BASE_URL}src/assets/images/client/mantenimiento-preventivo.jpg`;
+
 export function AboutSection() {
   return (
     <section
@@ -39,22 +41,22 @@ export function AboutSection() {
           </div>
         </figure>
 
-        {/* Part 3: Exact Mirrored 4 + 8 Preventive & Corrective Maintenance Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-6 lg:gap-10 items-start pt-1">
-          <div className="md:col-span-4 space-y-2.5">
-            <p className="text-xs sm:text-sm font-semibold text-[#0EA5E9]">
-              Cómo cuidamos tu equipo con mantenimiento de precisión
-            </p>
-            <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold tracking-[-0.025em] text-[#0C4A6E]">
+        <div className="grid items-center gap-6 rounded-3xl bg-[#F3FAFF] p-5 sm:grid-cols-[minmax(0,1fr)_minmax(12rem,18rem)] sm:gap-10 sm:p-8 lg:p-12">
+          <div className="max-w-xl">
+            <h3 className="text-2xl font-bold tracking-tight text-[#0C4A6E] sm:text-3xl">
               Mantenimiento técnico
             </h3>
-          </div>
-          <div className="md:col-span-8 space-y-3.5 sm:space-y-4 text-[15px] sm:text-lg leading-relaxed text-[#0369A1]">
-            <p>
+            <p className="mt-3 text-base leading-relaxed text-[#33556b] sm:text-lg">
               El polvo, la pelusa y el sarro afectan el rendimiento de tu equipo. Realizamos
               limpieza, revisión y mantenimiento para prevenir fallas y prolongar su vida útil.
             </p>
+            <a href={maintenanceBrochure} className="mt-4 inline-flex min-h-11 items-center font-semibold text-[#075985] underline underline-offset-4">
+              Ver folleto de mantenimiento
+            </a>
           </div>
+          <img src={maintenanceBrochure} alt="Folleto de mantenimiento de Nova Aura con su pingüino técnico de uniforme azul y manómetros."
+            width={1080} height={1080} loading="lazy" decoding="async"
+            className="mx-auto h-auto w-full max-w-72" />
         </div>
       </div>
     </section>

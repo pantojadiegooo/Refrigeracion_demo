@@ -21,13 +21,13 @@ const SERVICE_PHOTOS: Record<string, ServicePhoto> = {
     height: 562,
   },
   'mantenimiento-preventivo': {
-    src: 'https://lh3.googleusercontent.com/gps-cs-s/ALf8eb78StOUCXYkJb_zdUJi1hhnLVJMmpOAmZCb4guQJAm0EnFNVDXMY4Sxv-c8FqnSMCYPlDASzTeQRBXD31kFlr041vSRQp3Hv7tm0rxZn77PWNcKEgVcutqiXOrb-m6DJM5pzLheBeBJ1404=w1000-h1000-k-no',
+    src: '/src/assets/images/nova-real/mantenimiento.webp',
     alt: 'Unidad exterior Mirage con manómetros y bomba de vacío durante una intervención técnica de Nova Aura.',
     width: 562,
     height: 1000,
   },
   'reparacion-refrigeracion': {
-    src: 'https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4qxGg7VLw077hODcfoS325maIe8s6UbO8YwVxnuwYHOYWVqyPromure8HrdbtqjZXmkxjXxGXIMi9vsVXqdsL3p-8gQFiINXtWnn_MWUpXpKXqIQsBPC1TDhoHaYHCE6mcnovTZlF2Qihy=w1000-h1000-k-no',
+    src: '/src/assets/images/nova-real/reparacion.webp',
     alt: 'Refrigerador conectado a instrumentos de servicio y bomba de vacío, fotografía publicada por Nova Aura.',
     width: 562,
     height: 1000,

@@ -19,7 +19,6 @@
   inset: 0;
   width: 100%;
   height: 100%;
-  filter: drop-shadow(0 2px 5px #39BDF42e);
 }
 
 .nova-hero__ambient-bed {
@@ -244,7 +243,6 @@
   stroke-linecap: round;
   stroke-dasharray: .12 .88;
   stroke-dashoffset: 1;
-  filter: drop-shadow(0 0 5px #1baefeb0);
   animation: nova-air-flow 3.1s linear infinite;
 }
 
@@ -395,8 +393,9 @@
     background: linear-gradient(180deg, #f4fbff1e, transparent 25%, #39c8f915);
   }
   .nova-hero__ambient-air {
-    height: 65%;
-    opacity: .5;
+    inset: auto 0 0;
+    height: 48%;
+    opacity: .42;
   }
   .nova-hero__motion-toggle {
     bottom: .95rem;
@@ -429,9 +428,7 @@
   .nova-hero__secondary {
     padding: .65rem .05rem;
   }
-  .nova-air__pulse, .nova-air__blue-pulse {
-    filter: none;
-  }
+
 }
 
 @media (max-width: 350px) {
