@@ -60,11 +60,28 @@
 }
 
 .nova-hero__content {
+  mix-blend-mode: multiply;
   position: relative;
   z-index: 3;
-  width: min(45%, 590px);
+  width: min(49%, 670px);
   padding-block: 2.1rem 3rem;
   animation: nova-hero-arrive .95s cubic-bezier(.18,.82,.22,1) both;
+}
+
+.nova-hero__intro {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(.65rem, 1.5vw, 1.6rem);
+  max-width: 42rem;
+}
+
+.nova-hero__mascot {
+  display: block;
+  width: 100%;
+  max-width: clamp(7.8rem, 12vw, 12rem);
+  height: auto;
+  mix-blend-mode: multiply;
 }
 
 .nova-hero__title {
@@ -179,7 +196,7 @@
 .nova-hero__visual {
   position: absolute;
   z-index: 1;
-  inset: 0 0 0 40%;
+  inset: 0 0 0 47%;
   overflow: hidden;
   margin: 0;
   background: #dbeef7;
@@ -339,7 +356,7 @@
     min-height: 580px;
   }
   .nova-hero__content {
-    width: 46%;
+    width: 49%;
   }
   .nova-hero__title {
     font-size: clamp(3.1rem, 5.7vw, 4.1rem);
@@ -351,7 +368,7 @@
     gap: .45rem 1rem;
   }
   .nova-hero__visual {
-    left: 43%;
+    left: 47%;
   }
 }
 

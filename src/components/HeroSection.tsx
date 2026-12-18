@@ -59,13 +59,17 @@ export function HeroSection({ onRequestService }: HeroSectionProps) {
 
       <div className="nova-hero__layout">
         <div className="nova-hero__content">
-          <h1 id="hero-title" className="nova-hero__title">
-            <span className="nova-hero__title-line">Respira un</span>
-            <span className="nova-hero__title-line nova-hero__title-line--accent">aire nuevo.</span>
-          </h1>
+          <div className="nova-hero__intro">
+            <h1 id="hero-title" className="nova-hero__title">
+              <span className="nova-hero__title-line">Respira un</span>
+              <span className="nova-hero__title-line nova-hero__title-line--accent">aire nuevo.</span>
+            </h1>
+            <SafeImage src="/src/assets/images/nova-real/pinguino-nova-aura.jpg"
+              alt="Pingüino técnico de Nova Aura con uniforme rojo y manómetros"
+              width={1066} height={1599} loading="eager" className="nova-hero__mascot" />
+          </div>
           <p className="nova-hero__description">
-            Aire acondicionado y refrigeración para tu hogar o negocio.
-            Instalación, mantenimiento y reparación.
+            No solo vendemos aire, resolvemos climas.
           </p>
           <div className="nova-hero__actions">
             <button type="button" onClick={onRequestService} className="nova-hero__primary">

@@ -3,6 +3,7 @@ import { AboutSection } from './components/AboutSection';
 import { FooterSection } from './components/FooterSection';
 import { HeroSection } from './components/HeroSection';
 import { Navbar } from './components/Navbar';
+import { MirageSection } from './components/MirageSection';
 import { SpecialtiesSection } from './components/SpecialtiesSection';
 import { ReviewsSection } from './components/ReviewsSection';
 import { ServiceRequestSection } from './components/ServiceRequestSection';
@@ -46,6 +47,7 @@ export default function App() {
         <AboutSection />
         <ServicesSection />
         <SpecialtiesSection onSelectServiceForQuote={handleSelectServiceForQuote} />
+        <MirageSection />
         <ReviewsSection />
         <ServiceRequestSection
           preselectedServiceId={selection.serviceId}

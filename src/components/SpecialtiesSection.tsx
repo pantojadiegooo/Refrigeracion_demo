@@ -1,4 +1,4 @@
-import { AirVent, ArrowUpRight, BadgeCheck, Check, Snowflake } from 'lucide-react';
+import { AirVent, ArrowUpRight, Check, Snowflake } from 'lucide-react';
 import { SafeImage } from './SafeImage';
 
 interface SpecialtiesSectionProps {
@@ -9,15 +9,13 @@ const SPECIALTIES = [
   {
     title: 'Aire acondicionado',
     description: 'Venta, instalación, mantenimiento y reparación de minisplits.',
-    brandPartner: 'Promotores verificados de Mirage',
     details: [
       'Equipos Mirage, York y Carrier para distintos presupuestos.',
       'Cálculo de carga térmica para elegir el equipo adecuado.',
       'Enfriamiento, deshumidificación y filtración según el modelo.',
+      'Instalación sin costo en la compra de tu minisplit. Consulta condiciones al cotizar.',
       'Soluciones minisplit, inverter y multi-split para hogares y negocios.',
     ],
-    offer: 'Instalación sin costo en la compra de tu minisplit.',
-    offerNote: 'Consulta condiciones al cotizar.',
     image: '/src/assets/images/proyecto_residencial_terraza_1797362639723.jpg',
     imageAlt: 'Espacio residencial climatizado con difusores de aire en el techo',
     serviceId: 'instalacion-ac',
@@ -26,15 +24,12 @@ const SPECIALTIES = [
   {
     title: 'Refrigeración',
     description: 'Mantenimiento y reparación de equipos residenciales y comerciales.',
-    brandPartner: null,
     details: [
       'Refrigeradores, vitrinas y cámaras de conservación.',
       'Diagnóstico técnico y detección de fugas.',
       'Mantenimiento preventivo, correctivo y refacciones.',
       'Verificación del funcionamiento y la temperatura del equipo.',
     ],
-    offer: null,
-    offerNote: null,
     image: '/src/assets/images/proyecto_refrigeracion_comercial_1797362641800.jpg',
     imageAlt: 'Vitrinas de refrigeración comercial con puertas de vidrio',
     serviceId: 'reparacion-refrigeracion',
@@ -55,9 +50,12 @@ export function SpecialtiesSection({ onSelectServiceForQuote }: SpecialtiesSecti
         <h2 id="especialidades-title" className="text-2xl sm:text-4xl font-bold tracking-[-0.03em] text-[#0C4A6E]">
           Nuestras especialidades
         </h2>
+        <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#33556b] sm:text-lg">
+          Climatizamos los espacios donde vives y trabajas, y cuidamos los equipos que mantienen tus alimentos a la temperatura adecuada.
+        </p>
 
         <div className="mt-7 sm:mt-10 grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
-          {SPECIALTIES.map(({ title, description, brandPartner, details, offer, offerNote, image, imageAlt, serviceId, icon: Icon }) => (
+          {SPECIALTIES.map(({ title, description, details, image, imageAlt, serviceId, icon: Icon }) => (
             <article
               key={serviceId}
               className="group flex flex-col overflow-hidden rounded-3xl sm:rounded-[2rem] bg-white border border-[#CBE9FD] shadow-[0_20px_44px_-32px_rgba(2,132,199,0.4)] transition-colors hover:border-[#38BDF8]"
@@ -84,12 +82,6 @@ export function SpecialtiesSection({ onSelectServiceForQuote }: SpecialtiesSecti
                     <p className="text-sm sm:text-base leading-relaxed text-[#0369A1]">{description}</p>
                   </div>
                 </div>
-                {brandPartner && (
-                  <div className="flex items-center gap-2.5 border-l-2 border-[#0284C7] pl-3 text-sm font-semibold text-[#0C4A6E]">
-                    <BadgeCheck className="w-5 h-5 shrink-0 text-[#0284C7]" aria-hidden="true" />
-                    <span>{brandPartner}</span>
-                  </div>
-                )}
                 <ul className="space-y-2.5 text-sm leading-relaxed text-[#0369A1]">
                   {details.map((detail) => (
                     <li key={detail} className="flex items-start gap-2.5">
@@ -98,12 +90,6 @@ export function SpecialtiesSection({ onSelectServiceForQuote }: SpecialtiesSecti
                     </li>
                   ))}
                 </ul>
-                {offer && (
-                  <div className="rounded-xl bg-[#F0F9FF] border border-[#CBE9FD] px-4 py-3">
-                    <p className="text-sm font-semibold text-[#0C4A6E]">{offer}</p>
-                    <p className="mt-1 text-xs text-[#0369A1]">{offerNote}</p>
-                  </div>
-                )}
                 <button
                   type="button"
                   onClick={() => onSelectServiceForQuote(serviceId)}
