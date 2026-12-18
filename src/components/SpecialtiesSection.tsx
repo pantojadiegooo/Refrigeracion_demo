@@ -60,16 +60,15 @@ export function SpecialtiesSection({ onSelectServiceForQuote }: SpecialtiesSecti
               key={serviceId}
               className="group flex flex-col overflow-hidden rounded-3xl sm:rounded-[2rem] bg-white border border-[#CBE9FD] shadow-[0_20px_44px_-32px_rgba(2,132,199,0.4)] transition-colors hover:border-[#38BDF8]"
             >
-              <div className="relative aspect-[16/10] flex gap-1 overflow-hidden bg-[#E4F4FF]">
-                <div className="min-w-0 flex-1"><SafeImage
+              <div className="relative aspect-[16/10] overflow-hidden bg-[#E4F4FF]">
+                <SafeImage
                   src={image}
                   alt={imageAlt}
                   fallbackTitle={title}
                   width={1376}
                   height={768}
                   className="w-full h-full object-cover motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.025]"
-                /></div>
-                <img loading="lazy" className="w-[36%] object-cover" src={'./src/assets/images/nova-real/'+(serviceId==='instalacion-ac'?'t8':'t20')+'.jpg'} alt={serviceId==='instalacion-ac'?'Condensadora instalada en azotea':'Revisión del circuito de refrigeración'}/>
+                />
               </div>
               <div className="flex flex-1 flex-col gap-5 p-5 sm:p-7 lg:p-8">
                 <div className="flex items-start gap-4">
