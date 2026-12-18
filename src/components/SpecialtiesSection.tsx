@@ -1,4 +1,4 @@
-import { AirVent, ArrowUpRight, Check, Snowflake } from 'lucide-react';
+import { AirVent, ArrowUpRight, BadgeCheck, Check, Snowflake } from 'lucide-react';
 import { SafeImage } from './SafeImage';
 
 interface SpecialtiesSectionProps {
@@ -8,11 +8,13 @@ interface SpecialtiesSectionProps {
 const SPECIALTIES = [
   {
     title: 'Aire acondicionado',
-    description: 'Venta, instalación y mantenimiento de minisplits para tu espacio.',
+    description: 'Venta, instalación, mantenimiento y reparación de minisplits.',
+    brandPartner: 'Promotores verificados de Mirage',
     details: [
-      'York, Carrier y otras marcas para distintos presupuestos.',
+      'Equipos Mirage, York y Carrier para distintos presupuestos.',
       'Cálculo de carga térmica para elegir el equipo adecuado.',
       'Enfriamiento, deshumidificación y filtración según el modelo.',
+      'Soluciones minisplit, inverter y multi-split para hogares y negocios.',
     ],
     offer: 'Instalación sin costo en la compra de tu minisplit.',
     offerNote: 'Consulta condiciones al cotizar.',
@@ -24,10 +26,12 @@ const SPECIALTIES = [
   {
     title: 'Refrigeración',
     description: 'Mantenimiento y reparación de equipos residenciales y comerciales.',
+    brandPartner: null,
     details: [
       'Refrigeradores, vitrinas y cámaras de conservación.',
       'Diagnóstico técnico y detección de fugas.',
       'Mantenimiento preventivo, correctivo y refacciones.',
+      'Verificación del funcionamiento y la temperatura del equipo.',
     ],
     offer: null,
     offerNote: null,
@@ -53,7 +57,7 @@ export function SpecialtiesSection({ onSelectServiceForQuote }: SpecialtiesSecti
         </h2>
 
         <div className="mt-7 sm:mt-10 grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
-          {SPECIALTIES.map(({ title, description, details, offer, offerNote, image, imageAlt, serviceId, icon: Icon }) => (
+          {SPECIALTIES.map(({ title, description, brandPartner, details, offer, offerNote, image, imageAlt, serviceId, icon: Icon }) => (
             <article
               key={serviceId}
               className="group flex flex-col overflow-hidden rounded-3xl sm:rounded-[2rem] bg-white border border-[#CBE9FD] shadow-[0_20px_44px_-32px_rgba(2,132,199,0.4)] transition-colors hover:border-[#38BDF8]"
@@ -80,6 +84,12 @@ export function SpecialtiesSection({ onSelectServiceForQuote }: SpecialtiesSecti
                     <p className="text-sm sm:text-base leading-relaxed text-[#0369A1]">{description}</p>
                   </div>
                 </div>
+                {brandPartner && (
+                  <div className="flex items-center gap-2.5 border-l-2 border-[#0284C7] pl-3 text-sm font-semibold text-[#0C4A6E]">
+                    <BadgeCheck className="w-5 h-5 shrink-0 text-[#0284C7]" aria-hidden="true" />
+                    <span>{brandPartner}</span>
+                  </div>
+                )}
                 <ul className="space-y-2.5 text-sm leading-relaxed text-[#0369A1]">
                   {details.map((detail) => (
                     <li key={detail} className="flex items-start gap-2.5">

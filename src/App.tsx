@@ -44,7 +44,7 @@ export default function App() {
       <main id="contenido-principal" tabIndex={-1} className="flex-1 focus:outline-none">
         <HeroSection onRequestService={scrollToForm} />
         <AboutSection />
-        <ServicesSection onSelectServiceForQuote={handleSelectServiceForQuote} />
+        <ServicesSection />
         <SpecialtiesSection onSelectServiceForQuote={handleSelectServiceForQuote} />
         <ReviewsSection />
         <ServiceRequestSection

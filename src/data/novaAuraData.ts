@@ -39,7 +39,7 @@ export const NOVA_AURA_COMPANY = {
   address:
     'Ignacio Allende #33, Col. Paraje Zacatepec, Alcaldía Iztapalapa, C.P. 09560, Ciudad de México, CDMX',
   shortLocation: 'Iztapalapa · Ciudad de México',
-  schedule: 'Lunes a viernes · Desde las 9:00 a.m. · Atención en CDMX y Área Metropolitana',
+  schedule: 'Lunes a viernes · Desde las 9:00 a.m.',
   phoneDisplay: '+52 56 6210 0682',
   phoneDigits: '525662100682',
   phoneHref: 'tel:+525662100682',
@@ -49,9 +49,9 @@ export const NOVA_AURA_COMPANY = {
     'https://wa.me/525662100682?text=Hola%20Nova%20Aura%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20climatizaci%C3%B3n%20y%20refrigeraci%C3%B3n.',
   facebookUrl: 'https://www.facebook.com/share/1bpuKXMcJZ',
   googleMapsUrl:
-    'https://www.google.com/maps/search/?api=1&query=Nova+Aura+Refrigeraci%C3%B3n+y+Aire+Acondicionado+Ignacio+Allende+33+Paraje+Zacatepec+Iztapalapa+CDMX',
+    'https://www.google.com/maps/search/?api=1&query=Nova%20Aura%20Refrigeraci%C3%B3n%20y%20Aire%20Acondicionado&query_place_id=ChIJK2zGxRD90YURRGsAIb5l44o',
   googleRating: 4.8,
-  googleReviewCount: 74,
+  googleReviewCount: 23,
   heroImage: '/src/assets/images/hero_nova_aura_home_1797362639141.jpg',
   aboutImage: '/src/assets/images/quienes_somos_mantenimiento_1797362638055.jpg',
   proposalCredit: 'Propuesta privada de Grupo Castillo',

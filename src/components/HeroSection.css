@@ -1,0 +1,335 @@
+/* A light, architectural entry with a continuous current of air. */
+.nova-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  scroll-margin-top: 4rem;
+  background: linear-gradient(120deg, #fff 12%, #f8fcff 56%, #e6f5ff 100%);
+}
+
+.nova-hero__ambient {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 80% 0%, #c9ebff85, transparent 54%),
+    radial-gradient(ellipse at 17% 100%, #e1f5ffad, transparent 51%);
+}
+
+.nova-hero__current {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: .72;
+}
+
+.nova-hero__current-trace {
+  stroke-dasharray: .5 .5;
+  stroke-dashoffset: 1;
+  animation: nova-hero-flow 7.4s linear infinite;
+}
+
+.nova-hero__current-trace--secondary {
+  opacity: .55;
+  animation-delay: -1.4s;
+}
+
+.nova-hero__layout {
+  max-width: 1280px;
+  margin-inline: auto;
+  padding: clamp(2.6rem, 5.1vw, 5rem) clamp(1.25rem, 3.3vw, 2.65rem);
+  display: grid;
+  grid-template-columns: minmax(0, .87fr) minmax(0, 1.13fr);
+  gap: clamp(2.6rem, 5vw, 4.8rem);
+  align-items: center;
+}
+
+.nova-hero__content {
+  position: relative;
+  z-index: 2;
+  padding-block: clamp(1rem, 3.6vw, 3.6rem);
+}
+
+.nova-hero__title {
+  margin: 0;
+  max-width: 570px;
+  font-size: clamp(3.05rem, 4.3vw, 4.1rem);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -.065em;
+  color: #102b42;
+  text-wrap: balance;
+}
+
+.nova-hero__title span {
+  display: block;
+  margin-top: .1em;
+  color: #0369a1;
+  background: linear-gradient(114deg, #0369a1 5%, #0788c1 66%, #097eb4 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nova-hero__description {
+  margin-top: clamp(1.2rem, 2vw, 1.75rem);
+  max-width: 29rem;
+  color: #38566e;
+  font-size: clamp(1rem, 1.3vw, 1.13rem);
+  font-weight: 500;
+  line-height: 1.8;
+  text-wrap: pretty;
+}
+
+.nova-hero__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .55rem 1.45rem;
+  margin-top: clamp(1.7rem, 2.8vw, 2.35rem);
+}
+
+.nova-hero__primary,
+.nova-hero__secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.35rem;
+  gap: .75rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: .95rem;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background-color 220ms ease, color 220ms ease, box-shadow 220ms ease;
+}
+
+.nova-hero__primary {
+  position: relative;
+  padding: .95rem 1.2rem .95rem 1.45rem;
+  color: #fff;
+  background: #0369a1;
+  border: 1px solid transparent;
+  box-shadow: 0 10px 25px #0369a12b;
+  cursor: pointer;
+}
+
+.nova-hero__primary:hover {
+  background: #075985;
+  box-shadow: 0 14px 32px #0369a13a;
+}
+
+.nova-hero__secondary {
+  gap: .5rem;
+  padding: .75rem .12rem;
+  color: #075985;
+}
+
+.nova-hero__secondary:hover {
+  color: #023e65;
+}
+
+.nova-hero__primary svg,
+.nova-hero__secondary svg {
+  flex-shrink: 0;
+  transition: transform 220ms ease;
+}
+
+.nova-hero__primary:hover svg {
+  transform: translate(2px, -2px);
+}
+
+.nova-hero__secondary:hover svg {
+  transform: translate(2px, 2px);
+}
+
+.nova-hero__primary:focus-visible,
+.nova-hero__secondary:focus-visible {
+  outline: 3px solid #0284c7;
+  outline-offset: 5px;
+}
+
+.nova-hero__visual {
+  position: relative;
+  margin: 0;
+  min-width: 0;
+  isolation: isolate;
+}
+
+.nova-hero__visual::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  z-index: -1;
+  inset: 1.1rem -.8rem -.9rem .9rem;
+  border: 1px solid #74c5f2a0;
+  border-radius: 1rem 5.4rem 1rem 5.4rem;
+}
+
+.nova-hero__photo-frame {
+  position: relative;
+  overflow: hidden;
+  height: clamp(27rem, 39vw, 34.5rem);
+  border: 1px solid #ffffffc9;
+  border-radius: 1rem 5rem 1rem 5rem;
+  background: #ddeffb;
+  box-shadow: 0 24px 54px -28px #104e7964;
+}
+
+.nova-hero__photo {
+  position: relative;
+  z-index: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 15% 50%;
+}
+
+.nova-hero__photo-frame::after {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  content: "";
+  background: linear-gradient(125deg, #e0f6ff20 4%, transparent 44%, #0c4a6e0f 100%);
+  pointer-events: none;
+}
+
+.nova-hero__photo-current {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 1rem 5rem 1rem 5rem;
+}
+
+.nova-hero__photo-trace {
+  stroke-dasharray: .56 .44;
+  stroke-dashoffset: 1;
+  animation: nova-hero-flow 7.4s linear infinite;
+}
+
+.nova-hero__photo-trace--secondary {
+  opacity: .65;
+  animation-delay: -1.15s;
+}
+
+@keyframes nova-hero-flow {
+  to { stroke-dashoffset: 0; }
+}
+
+@media (max-width: 1023px) {
+  .nova-hero__layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.9rem;
+    padding-block: 3rem 3.5rem;
+  }
+
+  .nova-hero__content {
+    padding-block: 0;
+    max-width: 47rem;
+  }
+
+  .nova-hero__title {
+    max-width: 42rem;
+    font-size: clamp(2.7rem, 7.9vw, 4.6rem);
+  }
+
+  .nova-hero__photo-frame {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .nova-hero__photo {
+    object-position: center;
+  }
+
+  .nova-hero__current {
+    height: 82%;
+    opacity: .46;
+  }
+}
+
+@media (max-width: 520px) {
+  .nova-hero__layout {
+    padding: 2.5rem 1.25rem 2.6rem;
+    gap: 1.7rem;
+  }
+
+  .nova-hero__title {
+    max-width: 25rem;
+    font-size: clamp(2.45rem, 9.65vw, 3.4rem);
+    line-height: 1.04;
+    letter-spacing: -.06em;
+  }
+
+  .nova-hero__description {
+    line-height: 1.65;
+  }
+
+  .nova-hero__actions {
+    margin-top: 1.35rem;
+    gap: .4rem 1rem;
+  }
+
+  .nova-hero__primary,
+  .nova-hero__secondary {
+    min-height: 3rem;
+    font-size: .89rem;
+  }
+
+  .nova-hero__primary {
+    padding: .75rem .95rem .75rem 1.1rem;
+  }
+
+  .nova-hero__photo-frame {
+    aspect-ratio: 16 / 11;
+  }
+
+  .nova-hero__photo {
+    object-position: 26% 50%;
+  }
+
+  .nova-hero__visual::before {
+    inset: .65rem -.4rem -.55rem .55rem;
+    border-radius: .7rem 3.3rem .7rem 3.3rem;
+  }
+
+  .nova-hero__photo-frame,
+  .nova-hero__photo-current {
+    border-radius: .7rem 3rem .7rem 3rem;
+  }
+}
+
+@media (max-width: 350px) {
+  .nova-hero__layout {
+    padding-inline: 1rem;
+  }
+
+  .nova-hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nova-hero__current-trace,
+  .nova-hero__photo-trace {
+    animation: none;
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+  }
+
+  .nova-hero__primary,
+  .nova-hero__secondary,
+  .nova-hero__primary svg,
+  .nova-hero__secondary svg {
+    transition: none;
+  }
+}
